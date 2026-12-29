@@ -1,25 +1,64 @@
+
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="theme-color" content="#08090d">
-
-<meta name="apple-mobile-web-app-capable" content="yes">
-
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-
-<meta name="apple-mobile-web-app-title" content="PS5 Remote">
-
-<title>My PS5 Remote</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<title>PS5 Remote</title>
 <style>
-
-* {
-
-  box-sizing: border-box;
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080b12;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main {
+  text-align: center;
+  padding: 30px;
+  width: 100%;
+}
+h1 { font-size: 30px; }
+.status {
+  color: #929baa;
+  margin: 35px 0;
+}
+button {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  border: 2px solid #368bff;
+  background: #102b50;
+  color: #65a8ff;
+  font-size: 48px;
+  cursor: pointer;
+  box-shadow: 0 0 35px #176bff44;
+}
+button:active { transform: scale(.95); }
+.note {
+  color: #697587;
+  font-size: 13px;
+  margin-top: 35px;
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>PS5 Remote</h1>
+  <p class="status" id="status">Your remote is ready</p>
+  <button onclick="showStatus()" aria-label="Power">⏻</button>
+  <p class="note">Personal PlayStation controller</p>
+</main>
+<script>
+function showStatus() {
+  document.getElementById("status").textContent =
+    "Remote interface ready — connection not configured";
+}
+</script>
+</body>
+</html>
